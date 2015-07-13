@@ -1,7 +1,7 @@
 Overview
 =====
 Show me the demo already ! Try it in the browser : [here](http://novembermonk.github.io/kiui/livedemo/kiui.html)
-![switching between styles at runtime](media/themes.gif?raw=true)
+![switching between styles at runtime](http://novembermonk.github.io/kiui/media/themes.gif?raw=true)
 
 Have a look at a few GIFs : [Themes](http://novembermonk.github.io/kiui/media/styles.gif) [Dock Windows](http://novembermonk.github.io/kiui/media/dockspace.gif)
 [Text Edit](http://novembermonk.github.io/kiui/media/texteditx.gif) [Tweakin Style](http://novembermonk.github.io/kiui/media/styling.gif) [Tweakin Some More] (http://novembermonk.github.io/kiui/media/stylingbis.gif)
