@@ -43,6 +43,7 @@ Design Documents
 =====
 - [General Design](General Design)
 - [Layout System](Layout System)
+- [Style System](Style System)
 
 
 Rationale
