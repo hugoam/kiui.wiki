@@ -1,11 +1,15 @@
 Overview
 =====
+
+kiUi is a modern lightweight UI library oriented for tools and games
+It focuses on auto-layouting, code brevity, styling and themes as core features
+Other than that, it cuts on the bullshit
+
 Show me the demo already ! Try it in the browser : [here](http://novembermonk.github.io/kiui/livedemo/kiui.html)
 ![switching between styles at runtime](http://novembermonk.github.io/kiui/media/themes.gif?raw=true)
 
 Have a look at a few GIFs : [Themes](http://novembermonk.github.io/kiui/media/styles.gif) [Dock Windows](http://novembermonk.github.io/kiui/media/dockspace.gif)
 [Text Edit](http://novembermonk.github.io/kiui/media/texteditx.gif) [Tweakin Style](http://novembermonk.github.io/kiui/media/styling.gif) [Tweakin Some More] (http://novembermonk.github.io/kiui/media/stylingbis.gif)
-Open-source ! [Github](https://github.com/novembermonk/kiui)
 
 What makes it stick out ?
 =========================
@@ -23,16 +27,21 @@ Here are all the requirements and features that I strived to pack into this libr
 
 Technical specs :
 - Modern C++ (in the limit of my young knowledge)
-- Emscripten and
+- Emscripten frontend
 - Cross-Platform (tested under gcc, clang and msvc as of now)
 - Free as in beer and as in speech : MIT license
 - Lightweight : small codebase of around 15kLoC, 600kB footprint for the .dll on windows
 
 Quick Start
 =====
+[Create a button]()
+[Basic controls]()
+[Advanced schemes]()
 
 Design Documents
 =====
+[General Design](General Design)
+[Layout System](Layout System)
 
 
 Rationale
