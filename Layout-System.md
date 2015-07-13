@@ -4,6 +4,5 @@ The modern approach chosen for kiui is that everything must layout automatically
 
 This involves two automatisms : sizing, and positioning of the widgets.
 
-Every widget in kiui is sized automatically : a text button will wrap around its text content, an image button around the image.
-
-Every widget in kiui layouts its children automatically : the widgets are laid out in sequence along the widget axis, and it is itself sized depending on its content.
+- Every widget in kiui is sized automatically : a text button will wrap around its text content, an image button around the image.
+- Every widget in kiui layouts its children automatically : the widgets are laid out in sequence along the widget axis, and it is itself sized depending on its content.
