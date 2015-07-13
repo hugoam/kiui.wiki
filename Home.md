@@ -2,6 +2,7 @@ Overview
 =====
 
 kiUi is a modern lightweight UI library oriented for tools and games
+
 It focuses on auto-layouting, code brevity, styling and themes as core features
 Other than that, it cuts on the bullshit
 
@@ -34,14 +35,14 @@ Technical specs :
 
 Quick Start
 =====
-[Create a button]()
-[Basic controls]()
-[Advanced schemes]()
+- [Create a button]()
+- [Basic controls]()
+- [Advanced schemes]()
 
 Design Documents
 =====
-[General Design](General Design)
-[Layout System](Layout System)
+- [General Design](General Design)
+- [Layout System](Layout System)
 
 
 Rationale
