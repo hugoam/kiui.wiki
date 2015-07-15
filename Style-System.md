@@ -1,7 +1,5 @@
 The Style of an element determines the parameters to its layout, and to its visual appearance.
 
-The key to understanding Style / Widget is that
-
 ## Layout parameters
 - flow : whether or not the widget is part of the 'flow' (automatic layout)
 - clipping : whether or not the widget should be clipped
