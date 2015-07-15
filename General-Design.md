@@ -16,11 +16,8 @@ The effect of this is that for a given set of widgets (your interface), you can 
 
 Widgets
 
-Layout
-======
+## Layout
 
-Renderer
-========
+## Renderer
 
-Styles
-======
+## Styles
