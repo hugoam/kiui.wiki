@@ -1,6 +1,6 @@
 The center of kiui is its layout system.
 
-The modern approach chosen for kiui is that everything must layout automatically from the start, without any work from the user. Position and size is no longer a property the user must specify. When the user needs to, though, it is still possible.
+The modern approach chosen for kiui is that everything must layout automatically from the start, without any work from the user. Position and size is no longer a property the user must specify. When the user needs to, though, position and size can be set manually.
 
 This involves two automatisms : sizing, and positioning of the widgets.
 
