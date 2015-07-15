@@ -11,7 +11,7 @@ The Style of an element determines the parameters to its layout, and to its visu
 - padding : the padding between our rectangle and the rectangle in which the children are laid out
 - margin : the margin around us, when we are laid out by a parent
 - spacing : the spacing between our children in the flow, along both axis
-- pivot : FORWARD, FORWARD
+- pivot : the pivot determines layout direction : REVERSE means we sequence the widget from back-to-front, and FORWARD means we sequence them from front-to-back
 
 ## Graphic parameters
 - background_colour : the colour of the background of the widget
