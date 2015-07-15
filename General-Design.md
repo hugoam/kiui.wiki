@@ -12,8 +12,7 @@ This separation allows for really clean interface code. The logical part only te
 
 The effect of this is that for a given set of widgets (your interface), you can completely and instantly change the appearance just by replacing or modifying the style parameters.
 
-Widgets
-======
+## Widgets
 
 Widgets
 
